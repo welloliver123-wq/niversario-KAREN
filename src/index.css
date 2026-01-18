@@ -1,0 +1,71 @@
+:root {
+  --primary-color: #e31b23; /* Love Red */
+  --secondary-color: #ff99ac; /* Soft Pink */
+  --background-color: #fff0f5; /* Lavender Blush */
+  --card-bg: #ffffff;
+  --text-color: #4a151b;
+  --accent-gold: #ffd700;
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Montserrat', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--background-color);
+  background-image: radial-gradient(circle at 50% 50%, #ffffff 0%, #fff0f5 100%);
+  color: var(--text-color);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Floating Hearts Background Animation */
+@keyframes float {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+}
+
+.heart-bg {
+  position: fixed;
+  bottom: -10vh;
+  width: 20px;
+  height: 20px;
+  background-color: rgba(255, 105, 180, 0.3);
+  clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 50% 80%, 18% 100%, 0% 38%);
+  animation: float 15s linear infinite;
+  z-index: -1;
+}
+
+/* Typography */
+h1, h2, h3 {
+  font-family: var(--font-serif);
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+/* Container */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #fff0f5;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--secondary-color);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-color);
+}

@@ -1,0 +1,361 @@
+:root {
+  --primary-bg: #fafafa;
+  --secondary-bg: #ffffff;
+  --text-primary: #262626;
+  --text-secondary: #8e8e8e;
+  --border-color: #dbdbdb;
+  --link-color: #00376b;
+  --story-ring: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  --font-system: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: var(--primary-bg);
+  color: var(--text-primary);
+  font-family: var(--font-system);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.App {
+  max-width: 470px;
+  /* Mobile width optimized for Instagram Look */
+  margin: 0 auto;
+  background-color: var(--secondary-bg);
+  min-height: 100vh;
+  border-left: 1px solid var(--border-color);
+  border-right: 1px solid var(--border-color);
+  padding-bottom: 60px;
+}
+
+/* Header */
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--secondary-bg);
+  border-bottom: 1px solid var(--border-color);
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px;
+}
+
+.brand-title {
+  font-family: 'Billabong', cursive;
+  /* Fallback to cursive if font not loaded */
+  font-size: 1.8rem;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Grand+Hotel&display=swap');
+
+.brand-title {
+  font-family: 'Grand Hotel', cursive;
+}
+
+
+/* Profile Header */
+.profile-header {
+  padding: 20px 16px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.profile-top {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.profile-pic-container {
+  flex: 0 0 77px;
+  margin-right: 28px;
+}
+
+.profile-pic {
+  width: 77px;
+  height: 77px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 2px #d62976;
+  /* simplified ring */
+}
+
+.profile-stats {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  flex: 1;
+}
+
+.stat-value {
+  display: block;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+.profile-bio {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.username {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+}
+
+.profile-bio p {
+  margin: 0;
+}
+
+.link {
+  color: var(--link-color);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.stories-bar {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.story {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 60px;
+}
+
+.story-ring {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--story-ring);
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.story-circle {
+  background: white;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 2px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.story span {
+  font-size: 0.8rem;
+  margin-top: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.feed-tabs {
+  display: flex;
+  border-top: 1px solid var(--border-color);
+  margin-top: 10px;
+}
+
+.tab {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 44px;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.tab.active {
+  color: var(--text-primary);
+  border-top: 1px solid var(--text-primary);
+  margin-top: -1px;
+}
+
+/* Post Styles */
+.post {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 10px;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+}
+
+.post-header-left {
+  display: flex;
+  align-items: center;
+}
+
+.post-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.post-username {
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: block;
+}
+
+.post-location {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.post-image-container {
+  width: 100%;
+  position: relative;
+  background: #efefef;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.post-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.heart-animation {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 5rem;
+  animation: pop 0.8s ease-out forwards;
+}
+
+@keyframes pop {
+  0% {
+    transform: translate(-50%, -50%) scale(0);
+    opacity: 0;
+  }
+
+  50% {
+    transform: translate(-50%, -50%) scale(1.2);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0;
+  }
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 16px 8px;
+}
+
+.action-buttons-left {
+  display: flex;
+  gap: 16px;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: var(--text-primary);
+}
+
+.action-btn.liked svg {
+  fill: #ed4956;
+  color: #ed4956;
+}
+
+.post-likes {
+  padding: 0 16px;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.post-caption {
+  padding: 0 16px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.post-username-caption {
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.post-comments-link {
+  padding: 6px 16px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.post-time {
+  padding: 0 16px;
+  color: var(--text-secondary);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+
+/* Summary Section */
+.summary-section {
+  padding: 40px 16px;
+  text-align: center;
+  background: #f9f9f9;
+  margin-top: 20px;
+}
+
+.divider {
+  font-size: 2rem;
+  color: #ed4956;
+  margin-bottom: 10px;
+}
+
+.summary-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Bottom Nav */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 470px;
+  background: var(--secondary-bg);
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  z-index: 99;
+}
